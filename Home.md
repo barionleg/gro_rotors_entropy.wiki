@@ -1,5 +1,5 @@
-Welcome to the gro_rotors_entropy wiki!
-
+[Welcome to the gro_rotors_entropy wiki!
+](https://github.com/barionleg/gro_rotors_entropy/wiki/Home/)
 
 
 Entropy
