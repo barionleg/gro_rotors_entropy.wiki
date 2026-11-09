@@ -1,6 +1,12 @@
-[Welcome to the gro_rotors_entropy wiki!
-](https://github.com/barionleg/gro_rotors_entropy/wiki/Home/)
+[Welcome to the gro_rotors_entropy wiki!](https://github.com/barionleg/gro_rotors_entropy/wiki/Home/)
 
+
+https://barionleg.github.io/gro_rotors_entropy/entropy.html
+
+<img width="704" height="440" alt="image" src="https://github.com/user-attachments/assets/b97fbfa0-5673-4be6-b72c-21cd12eda73c" />
+
+
+https://ROTORS@bitbucket.org/rotors/entropy
 
 Entropy
 =======
