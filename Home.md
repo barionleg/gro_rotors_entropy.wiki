@@ -1,12 +1,24 @@
 [Welcome to the gro_rotors_entropy wiki!](https://github.com/barionleg/gro_rotors_entropy/wiki/Home/)
 
+Demo:
 
 https://barionleg.github.io/gro_rotors_entropy/entropy.html
+
 
 <img width="704" height="440" alt="image" src="https://github.com/user-attachments/assets/b97fbfa0-5673-4be6-b72c-21cd12eda73c" />
 
 
-https://ROTORS@bitbucket.org/rotors/entropy
+[ka-Ge](https://github.com/barionleg/gro_rotors_entropy/tree/master/ka-GE) (რატომ კა? = картулад; და რატომ GE? = Georgien on Translit): 
+
+[Demo ka-GE](https://barionleg.github.io/gro_rotors_entropy/ენტროპია.html): https://barionleg.github.io/gro_rotors_entropy/ენტროპია.html
+
+https://barionleg.github.io/gro_rotors_entropy/ენტროპია.html
+
+[ru-Ru](https://github.com/barionleg/gro_rotors_entropy/blob/master/ru-RUS/readme.md)  (uR.) ირ წერტილი არ დაგავიწყდეთ, რომ თეთრი ვეფხის ბუნებრივი გარემო ჭაღარა სიბæრიაა ღრუბლირი, იგივე  ღРублиЯ,  ღРублиR, იდეალურად ღРублиЯR.
+
+[Demo ru-RUS](https://barionleg.github.io/gro_rotors_entropy/энтропия.html):  https://barionleg.github.io/gro_rotors_entropy/энтропия.html
+
+მაშსდამე:  Physic Chemie Ski  = Py_C_Ckuü (written on Translit) = Русский написанный уже на энад диалекты ФизикА & ХимиЯ 
 
 Entropy
 =======
@@ -17,7 +29,7 @@ This is a browser-based educational application that simulates an ideal gas cons
 of identical, classical, hard spheres moving around inside a two-dimensional box.
 All collisions are perfectly elastic.
 To learn more about the specific mathematical properties of this sort of
-physical model, the keyword to search on is "[dynamical billiards](https://en.wikipedia.org/wiki/Dynamical_billiards)." or "[Billard_de_Sinaï](https://fr.wikipedia.org/wiki/Billard_de_Sinaï)"
+physical model, the keyword to search on is "[dynamical billiards](https://en.wikipedia.org/wiki/Dynamical_billiards)." or "[Sinaï Billiard](https://fr.wikipedia.org/wiki/Billard_de_Sinaï)"
 You can run the app by going to the following URL:
 [http://www.lightandmatter.com/entropy](http://www.lightandmatter.com/entropy)
 
